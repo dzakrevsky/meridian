@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Внедрение CRM для малого и среднего бизнеса — настройка под ключ | Meridian</title>
+  <meta name="description" content="Внедрение и настройка CRM-системы: заявки со всех каналов в одном месте, автоматические напоминания, прозрачная воронка продаж. Подбираем CRM под ваш бизнес и обучаем команду." />
+  <link rel="canonical" href="https://meridian.example/services/crm/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meridian" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Внедрение CRM: ни одна заявка больше не потеряется — Meridian" />
+  <meta property="og:description" content="Заявки со всех каналов в одном месте, напоминания менеджерам, прозрачная воронка продаж. Внедрение под ключ с обучением команды." />
+  <meta property="og:url" content="https://meridian.example/services/crm/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://meridian.example/" },
+      { "@type": "ListItem", "position": 2, "name": "Услуги", "item": "https://meridian.example/services/" },
+      { "@type": "ListItem", "position": 3, "name": "Внедрение CRM", "item": "https://meridian.example/services/crm/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Внедрение CRM",
+    "serviceType": "Внедрение и настройка CRM-систем",
+    "description": "Внедрение CRM под ключ: заявки со всех каналов в одном месте, автоматические напоминания, прозрачная воронка продаж, обучение команды.",
+    "provider": { "@type": "Organization", "name": "Meridian", "url": "https://meridian.example/" },
+    "url": "https://meridian.example/services/crm/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Какую CRM-систему вы внедряете?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Ту, которая подходит вашему бизнесу и бюджету. Мы не привязаны к конкретному вендору, поэтому подбираем систему под ваши процессы, а не подгоняем процессы под систему." }
+      },
+      {
+        "@type": "Question",
+        "name": "Сколько времени занимает внедрение CRM?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Базовая настройка с воронкой, заявками с сайта и напоминаниями обычно занимает несколько недель. Интеграции с телефонией, мессенджерами и другими системами добавляются поэтапно." }
+      },
+      {
+        "@type": "Question",
+        "name": "Приживётся ли CRM у наших менеджеров?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Мы настраиваем CRM вокруг того, как команда реально работает, убираем лишние поля и шаги, обучаем менеджеров и остаёмся на связи после запуска. CRM приживается, когда упрощает работу, а не усложняет." }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=6" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Meridian — на главную">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+          <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Meridian</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="/services/">Услуги</a>
+        <a href="/cases/">Кейсы</a>
+        <a href="/#process">Как мы работаем</a>
+        <a href="/#faq">Вопросы</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/#contact" class="btn btn-primary btn-sm">Получить бесплатный аудит</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="/services/">Услуги</a>
+      <a href="/cases/">Кейсы</a>
+      <a href="/#process">Как мы работаем</a>
+      <a href="/#faq">Вопросы</a>
+      <a href="/#contact" class="btn btn-primary">Получить бесплатный аудит</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero article-hero">
+      <div class="container">
+        <nav aria-label="Хлебные крошки">
+          <ol class="breadcrumbs">
+            <li><a href="/">Главная</a></li>
+            <li><a href="/services/">Услуги</a></li>
+            <li>Внедрение CRM</li>
+          </ol>
+        </nav>
+        <h1>Внедрение CRM: ни одна заявка больше не потеряется</h1>
+        <p class="lede">Заявки со всех каналов — сайта, телефона, мессенджеров — попадают в одно место. У каждого клиента есть история, у каждого менеджера — напоминания, у руководителя — прозрачная воронка продаж.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container prose">
+        <h2>Когда бизнесу пора внедрять CRM</h2>
+        <ul>
+          <li>Заявки приходят в почту, мессенджеры и по телефону — и часть остаётся без ответа.</li>
+          <li>Менеджеры забывают перезвонить, и сделки тихо умирают.</li>
+          <li>База клиентов живёт в Excel — и уходит вместе с уволившимся менеджером.</li>
+          <li>Непонятно, сколько сделок в работе и почему клиенты отваливаются.</li>
+          <li>Продажи держатся на памяти и добросовестности конкретных людей.</li>
+        </ul>
+
+        <h2>Что мы делаем</h2>
+        <ul>
+          <li><strong>Аудит продаж.</strong> Разбираем путь клиента от первого обращения до оплаты и находим, где заявки теряются.</li>
+          <li><strong>Подбор системы.</strong> Мы не привязаны к вендорам — выбираем CRM под ваши процессы и бюджет.</li>
+          <li><strong>Настройка воронок.</strong> Этапы сделок, обязательные действия, автоматические напоминания.</li>
+          <li><strong>Интеграции.</strong> Подключаем <a href="/services/websites/">сайт</a>, телефонию и мессенджеры, чтобы заявки попадали в CRM сами. Подробнее — в услуге <a href="/services/integrations/">интеграции систем</a>.</li>
+          <li><strong>Обучение и поддержка.</strong> Учим команду, упрощаем лишнее и остаёмся на связи после запуска.</li>
+        </ul>
+
+        <div class="ba-grid">
+          <div class="ba-col ba-before">
+            <h3>Было</h3>
+            <ul>
+              <li>Заявки в пяти местах, часть без ответа</li>
+              <li>«Я думал, ты ему перезвонишь»</li>
+              <li>База клиентов в Excel у каждого своя</li>
+              <li>Воронка продаж — в голове у директора</li>
+            </ul>
+          </div>
+          <div class="ba-col ba-after">
+            <h3>Стало</h3>
+            <ul>
+              <li>Все заявки в одном окне, с ответственным</li>
+              <li>CRM сама напоминает о каждом шаге</li>
+              <li>История клиентов принадлежит компании</li>
+              <li>Воронка и загрузка менеджеров — на экране</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2>Как проходит внедрение</h2>
+        <ol class="steps-vertical">
+          <li><h3>Аудит процесса продаж</h3><p>Смотрим, как заявка проходит путь до оплаты и где теряются клиенты.</p></li>
+          <li><h3>Настройка под ваш процесс</h3><p>Воронки, поля, права, автоматические действия — без лишнего, что мешает работать.</p></li>
+          <li><h3>Подключение каналов</h3><p>Сайт, телефония, почта и мессенджеры начинают складывать заявки в CRM автоматически.</p></li>
+          <li><h3>Обучение и запуск</h3><p>Обучаем команду на реальных сделках и сопровождаем первые недели работы.</p></li>
+        </ol>
+
+        <h2>Частые вопросы</h2>
+        <h3>Какую CRM вы внедряете?</h3>
+        <p>Ту, которая подходит вашему бизнесу и бюджету. Мы не привязаны к конкретному вендору — подбираем систему под процессы, а не наоборот.</p>
+        <h3>Сколько занимает внедрение?</h3>
+        <p>Базовая настройка с воронкой и заявками с сайта — обычно несколько недель. Интеграции добавляются поэтапно, не останавливая работу отдела продаж.</p>
+        <h3>Приживётся ли CRM у менеджеров?</h3>
+        <p>CRM приживается, когда упрощает работу. Поэтому мы строим её вокруг того, как команда реально работает, и убираем всё лишнее.</p>
+
+        <p>Как это выглядит в жизни: <a href="/cases/leads-crm/">кейс о внедрении CRM в компании профессиональных услуг</a>.</p>
+
+        <div class="cta-banner">
+          <div>
+            <h2>Посчитаем, сколько заявок вы теряете сейчас</h2>
+            <p>Бесплатный аудит покажет, где обращения клиентов выпадают из вашего процесса продаж и сколько это стоит бизнесу.</p>
+          </div>
+          <a href="/#contact" class="btn btn-lg">Получить бесплатный аудит</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="brand" aria-label="Meridian — на главную">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+            <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-name">Meridian</span>
+        </a>
+        <p>Внешний технологический отдел для растущего бизнеса.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Разделы сайта">
+        <a href="/services/websites/">Сайты для бизнеса</a>
+        <a href="/services/crm/">Внедрение CRM</a>
+        <a href="/services/automation/">Автоматизация</a>
+        <a href="/services/ai/">Искусственный интеллект</a>
+        <a href="/services/custom-software/">Заказная разработка</a>
+        <a href="/services/integrations/">Интеграции</a>
+        <a href="/services/analytics/">Аналитика и дашборды</a>
+        <a href="/cases/">Кейсы</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Meridian. Все права защищены.</p>
+      <a href="mailto:hello@meridian.example">hello@meridian.example</a>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=3"></script>
+</body>
+</html>

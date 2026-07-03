@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Интеграция систем: сайт, CRM, склад и бухгалтерия в единой связке | Meridian</title>
+  <meta name="description" content="Интеграция бизнес-систем: связываем сайт, CRM, склад, бухгалтерию, телефонию и мессенджеры. Данные передаются автоматически — команда перестаёт переносить их вручную." />
+  <link rel="canonical" href="https://meridian.example/services/integrations/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meridian" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Интеграции: ваши системы наконец заговорят друг с другом | Meridian" />
+  <meta property="og:description" content="Сайт, CRM, склад, бухгалтерия и телефония в одной связке. Синхронизация в реальном времени, без ручного переноса данных." />
+  <meta property="og:url" content="https://meridian.example/services/integrations/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://meridian.example/" },
+      { "@type": "ListItem", "position": 2, "name": "Услуги", "item": "https://meridian.example/services/" },
+      { "@type": "ListItem", "position": 3, "name": "Интеграция систем", "item": "https://meridian.example/services/integrations/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Интеграция систем и сервисов",
+    "serviceType": "Интеграция бизнес-систем",
+    "description": "Связываем сайт, CRM, склад, бухгалтерию, телефонию и мессенджеры: данные передаются автоматически, без ручного переноса.",
+    "provider": { "@type": "Organization", "name": "Meridian", "url": "https://meridian.example/" },
+    "url": "https://meridian.example/services/integrations/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "С какими системами вы работаете?",
+        "acceptedAnswer": { "@type": "Answer", "text": "С любыми, у которых есть программный интерфейс (API), — это почти все современные CRM, интернет-магазины, учётные и складские системы. Для систем без API настраиваем обмен через файлы или базу данных." }
+      },
+      {
+        "@type": "Question",
+        "name": "Что если наши системы старые?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Старые системы — обычная ситуация. Мы находим способ обмена данными почти всегда, а если система совсем закрыта — предлагаем план постепенной замены без остановки работы." }
+      },
+      {
+        "@type": "Question",
+        "name": "Не сломается ли интеграция при обновлении систем?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Мы настраиваем мониторинг: если обмен остановился, мы узнаём об этом первыми и чиним в рамках поддержки — чаще всего раньше, чем это заметит ваша команда." }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=6" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Meridian — на главную">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+          <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Meridian</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="/services/">Услуги</a>
+        <a href="/cases/">Кейсы</a>
+        <a href="/#process">Как мы работаем</a>
+        <a href="/#faq">Вопросы</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/#contact" class="btn btn-primary btn-sm">Получить бесплатный аудит</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="/services/">Услуги</a>
+      <a href="/cases/">Кейсы</a>
+      <a href="/#process">Как мы работаем</a>
+      <a href="/#faq">Вопросы</a>
+      <a href="/#contact" class="btn btn-primary">Получить бесплатный аудит</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero article-hero">
+      <div class="container">
+        <nav aria-label="Хлебные крошки">
+          <ol class="breadcrumbs">
+            <li><a href="/">Главная</a></li>
+            <li><a href="/services/">Услуги</a></li>
+            <li>Интеграция систем</li>
+          </ol>
+        </nav>
+        <h1>Интеграции: ваши системы наконец заговорят друг с другом</h1>
+        <p class="lede">Сайт, CRM, склад, бухгалтерия, телефония и мессенджеры — в одной связке. Данные передаются автоматически, а команда перестаёт быть «живой интеграцией», перепечатывая всё вручную.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container prose">
+        <h2>Знакомые симптомы</h2>
+        <ul>
+          <li>Заказ с сайта вручную заводится в учётную систему, а потом ещё раз — в складскую.</li>
+          <li>Остатки на сайте не совпадают с реальным складом, и клиенты заказывают то, чего нет.</li>
+          <li>Менеджер держит открытыми три программы и переключается между ними весь день.</li>
+          <li>Отчёт собирается из пяти источников, и цифры в них не сходятся.</li>
+          <li>После каждого «переноса вручную» кто-то ищет, где потерялась ошибка.</li>
+        </ul>
+
+        <h2>Что мы связываем</h2>
+        <ul>
+          <li><strong>Сайт и CRM.</strong> Заявки и заказы попадают в <a href="/services/crm/">CRM</a> мгновенно, с источником и историей.</li>
+          <li><strong>CRM и учёт.</strong> Сделка автоматически превращается в счёт и отгрузку — без повторного ввода.</li>
+          <li><strong>Склад и витрины.</strong> Остатки и цены синхронизируются в реальном времени.</li>
+          <li><strong>Телефонию и мессенджеры.</strong> Звонки и переписки прикрепляются к карточке клиента.</li>
+          <li><strong>Всё — с аналитикой.</strong> Данные стекаются в <a href="/services/analytics/">единый дашборд</a> руководителя.</li>
+        </ul>
+
+        <div class="ba-grid">
+          <div class="ba-col ba-before">
+            <h3>Было</h3>
+            <ul>
+              <li>Один заказ вносится в три системы</li>
+              <li>Остатки на сайте «примерно правильные»</li>
+              <li>Ошибки переноса ищутся часами</li>
+              <li>Цифры отделов не сходятся</li>
+            </ul>
+          </div>
+          <div class="ba-col ba-after">
+            <h3>Стало</h3>
+            <ul>
+              <li>Заказ вводится один раз — дальше сам</li>
+              <li>Сайт и склад — одна правда</li>
+              <li>Передача данных без человеческого фактора</li>
+              <li>Все отделы смотрят в одни цифры</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2>Как проходит работа</h2>
+        <ol class="steps-vertical">
+          <li><h3>Карта данных</h3><p>Разбираем, какие данные где рождаются, куда переносятся вручную и где теряются.</p></li>
+          <li><h3>Проект связки</h3><p>Определяем главную систему для каждого типа данных и правила обмена — без дублей и конфликтов.</p></li>
+          <li><h3>Подключение</h3><p>Настраиваем обмен поэтапно, начиная с участка, где ручного труда больше всего.</p></li>
+          <li><h3>Мониторинг</h3><p>Следим за обменом: если что-то остановилось, узнаём и чиним раньше, чем это заметит команда.</p></li>
+        </ol>
+
+        <h2>Частые вопросы</h2>
+        <h3>С какими системами вы работаете?</h3>
+        <p>С любыми, у которых есть API, — это почти все современные CRM, магазины и учётные системы. Для закрытых систем настраиваем обмен через файлы или базу данных.</p>
+        <h3>Что если наши системы старые?</h3>
+        <p>Обычная ситуация. Способ обмена находится почти всегда; если система совсем закрыта — предложим план постепенной замены без остановки работы.</p>
+        <h3>Не сломается ли интеграция при обновлениях?</h3>
+        <p>Мы мониторим обмен и чиним в рамках поддержки — чаще всего раньше, чем сбой заметит ваша команда.</p>
+
+        <p>Как это выглядит в жизни: <a href="/cases/wholesale-orders/">кейс о связке заказов, склада и счетов у дистрибьютора</a>.</p>
+
+        <div class="cta-banner">
+          <div>
+            <h2>Посчитаем, во сколько обходится ручной перенос данных</h2>
+            <p>Бесплатный аудит покажет, сколько часов и ошибок съедает отсутствие интеграций — и с чего начать.</p>
+          </div>
+          <a href="/#contact" class="btn btn-lg">Получить бесплатный аудит</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="brand" aria-label="Meridian — на главную">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+            <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-name">Meridian</span>
+        </a>
+        <p>Внешний технологический отдел для растущего бизнеса.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Разделы сайта">
+        <a href="/services/websites/">Сайты для бизнеса</a>
+        <a href="/services/crm/">Внедрение CRM</a>
+        <a href="/services/automation/">Автоматизация</a>
+        <a href="/services/ai/">Искусственный интеллект</a>
+        <a href="/services/custom-software/">Заказная разработка</a>
+        <a href="/services/integrations/">Интеграции</a>
+        <a href="/services/analytics/">Аналитика и дашборды</a>
+        <a href="/cases/">Кейсы</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Meridian. Все права защищены.</p>
+      <a href="mailto:hello@meridian.example">hello@meridian.example</a>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=3"></script>
+</body>
+</html>

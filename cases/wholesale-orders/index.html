@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кейс: автоматизация приёма заказов у оптового дистрибьютора | Meridian</title>
+  <meta name="description" content="Как оптовая компания избавилась от ручного ввода заказов в три системы: единая платформа, интеграция со складом и счетами, автоподтверждения клиентам. Разбор проекта с результатами." />
+  <link rel="canonical" href="https://meridian.example/cases/wholesale-orders/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Meridian" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Кейс: как оптовый дистрибьютор избавился от ручного ввода заказов" />
+  <meta property="og:description" content="Заказы вносились в три системы вручную, ошибки были нормой. Теперь заказ вводится один раз — дальше всё происходит само." />
+  <meta property="og:url" content="https://meridian.example/cases/wholesale-orders/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://meridian.example/" },
+      { "@type": "ListItem", "position": 2, "name": "Кейсы", "item": "https://meridian.example/cases/" },
+      { "@type": "ListItem", "position": 3, "name": "Автоматизация приёма заказов у дистрибьютора", "item": "https://meridian.example/cases/wholesale-orders/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Как оптовый дистрибьютор избавился от ручного ввода заказов",
+    "description": "Единая платформа заказов, связанная со складом и счетами: заказ вводится один раз, ошибки практически исчезли.",
+    "inLanguage": "ru",
+    "datePublished": "2026-05-14",
+    "dateModified": "2026-07-02",
+    "author": { "@type": "Organization", "name": "Meridian", "url": "https://meridian.example/" },
+    "publisher": { "@type": "Organization", "name": "Meridian", "url": "https://meridian.example/" },
+    "mainEntityOfPage": "https://meridian.example/cases/wholesale-orders/"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=6" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Meridian — на главную">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+          <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Meridian</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="/services/">Услуги</a>
+        <a href="/cases/">Кейсы</a>
+        <a href="/#process">Как мы работаем</a>
+        <a href="/#faq">Вопросы</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/#contact" class="btn btn-primary btn-sm">Получить бесплатный аудит</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="/services/">Услуги</a>
+      <a href="/cases/">Кейсы</a>
+      <a href="/#process">Как мы работаем</a>
+      <a href="/#faq">Вопросы</a>
+      <a href="/#contact" class="btn btn-primary">Получить бесплатный аудит</a>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <section class="subpage-hero article-hero">
+        <div class="container">
+          <nav aria-label="Хлебные крошки">
+            <ol class="breadcrumbs">
+              <li><a href="/">Главная</a></li>
+              <li><a href="/cases/">Кейсы</a></li>
+              <li>Автоматизация приёма заказов</li>
+            </ol>
+          </nav>
+          <p class="case-tag">Оптовая дистрибуция</p>
+          <h1 style="margin-top: 16px;">Как оптовый дистрибьютор избавился от ручного ввода заказов</h1>
+          <p class="lede">История о компании, где менеджеры целыми днями перепечатывали заказы из почты в учётные системы, — и о том, что изменилось, когда заказ стал вводиться один раз.</p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="container prose">
+          <h2>Контекст</h2>
+          <p>Оптовая компания, сотни заказов в неделю от постоянных клиентов — магазинов и небольших сетей. Заказы приходили как удобно клиенту: по телефону, по почте, в мессенджерах. Так сложилось исторически, и клиентов это устраивало.</p>
+          <p>Не устраивало другое: внутри компании каждый заказ жил тройной жизнью. Менеджер записывал его себе, затем вносил в учётную систему, затем — в складскую. Три ввода одних и тех же данных, тремя разными людьми в разное время.</p>
+
+          <h2>Проблема</h2>
+          <p>Последствия были предсказуемы. Опечатки в количестве и артикулах приводили к неправильным отгрузкам — а каждая неправильная отгрузка означала возврат, повторную доставку и неприятный разговор с клиентом. Сотрудники тратили на ввод данных целые дни, при этом нанимать людей «на перепечатывание» становилось всё дороже.</p>
+          <p>Хуже всего было владельцу: чтобы понять, что происходит с заказами, приходилось звонить менеджерам и ждать сводку. Реальной картины дня не было ни у кого.</p>
+
+          <h2>Что мы сделали</h2>
+          <ol class="steps-vertical">
+            <li><h3>Аудит потока заказов</h3><p>Прошли путь заказа от письма клиента до отгрузки и посчитали, сколько раз данные вводятся вручную и где чаще всего появляются ошибки.</p></li>
+            <li><h3>Единая платформа заказов</h3><p>Построили <a href="/services/custom-software/">внутреннюю платформу</a>, куда заказ вносится один раз — менеджером или самим клиентом через личный кабинет.</p></li>
+            <li><h3>Интеграция со складом и счетами</h3><p><a href="/services/integrations/">Связали платформу</a> с учётной и складской системами: заказ сам резервирует товар и формирует счёт.</p></li>
+            <li><h3>Автоподтверждения клиентам</h3><p>Клиент получает подтверждение заказа и статус отгрузки автоматически — без звонков менеджеру.</p></li>
+          </ol>
+
+          <div class="ba-grid">
+            <div class="ba-col ba-before">
+              <h3>Было</h3>
+              <ul>
+                <li>Каждый заказ вводится вручную трижды</li>
+                <li>Опечатки — неправильные отгрузки и возвраты</li>
+                <li>Менеджеры заняты вводом, а не клиентами</li>
+                <li>Картина дня — по звонкам и сводкам</li>
+              </ul>
+            </div>
+            <div class="ba-col ba-after">
+              <h3>Стало</h3>
+              <ul>
+                <li>Заказ вводится один раз — дальше всё само</li>
+                <li>Склад и счета обновляются автоматически</li>
+                <li>Менеджеры работают с клиентами</li>
+                <li>Каждый заказ виден владельцу в реальном времени</li>
+              </ul>
+            </div>
+          </div>
+
+          <h2>Результаты для бизнеса</h2>
+          <ul class="result-list">
+            <li><span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ошибки в заказах практически исчезли — вместе с возвратами и повторными доставками.</li>
+            <li><span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Та же команда обрабатывает заметно больше заказов — рост перестал требовать новых сотрудников «на ввод».</li>
+            <li><span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Владелец видит каждый заказ, остатки и отгрузки в реальном времени — без звонков и сводок.</li>
+            <li><span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Часть клиентов перешла на самостоятельное оформление через личный кабинет — им так быстрее.</li>
+          </ul>
+
+          <h2>Что дальше</h2>
+          <p>Проект продолжается: следующий этап — <a href="/services/analytics/">дашборд закупок</a>, который подсказывает, что и когда заказывать у поставщиков, опираясь на реальную скорость продаж.</p>
+
+          <div class="cta-banner">
+            <div>
+              <h2>В вашей компании данные тоже вводятся по три раза?</h2>
+              <p>Запросите бесплатный аудит — посчитаем, сколько стоит ручной ввод, и покажем, как от него избавиться.</p>
+            </div>
+            <a href="/#contact" class="btn btn-lg">Получить бесплатный аудит</a>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="brand" aria-label="Meridian — на главную">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+            <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-name">Meridian</span>
+        </a>
+        <p>Внешний технологический отдел для растущего бизнеса.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Разделы сайта">
+        <a href="/services/websites/">Сайты для бизнеса</a>
+        <a href="/services/crm/">Внедрение CRM</a>
+        <a href="/services/automation/">Автоматизация</a>
+        <a href="/services/ai/">Искусственный интеллект</a>
+        <a href="/services/custom-software/">Заказная разработка</a>
+        <a href="/services/integrations/">Интеграции</a>
+        <a href="/services/analytics/">Аналитика и дашборды</a>
+        <a href="/cases/">Кейсы</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Meridian. Все права защищены.</p>
+      <a href="mailto:hello@meridian.example">hello@meridian.example</a>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=3"></script>
+</body>
+</html>

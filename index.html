@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian — ваш внешний технологический отдел</title>
+  <meta name="description" content="Мы анализируем ваш бизнес, находим, где теряются клиенты, время и выручка, и создаём системы, которые это исправляют. Один партнёр — все технологические решения." />
+  <link rel="canonical" href="https://meridian.example/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meridian" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Meridian — ваш внешний технологический отдел" />
+  <meta property="og:description" content="Анализируем бизнес, находим потери клиентов, времени и выручки — и строим системы, которые их устраняют. Бесплатный аудит за 24 часа." />
+  <meta property="og:url" content="https://meridian.example/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Meridian",
+    "url": "https://meridian.example/",
+    "email": "hello@meridian.example",
+    "description": "Внешний технологический отдел для малого и среднего бизнеса: сайты, CRM, автоматизация, ИИ, интеграции и аналитика.",
+    "sameAs": []
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Meridian",
+    "url": "https://meridian.example/",
+    "inLanguage": "ru"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Meridian">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+          <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Meridian</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="/services/" data-i18n="nav.services">Услуги</a>
+        <a href="/cases/" data-i18n="nav.cases">Кейсы</a>
+        <a href="#process" data-i18n="nav.process">Как мы работаем</a>
+        <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.cta">Получить бесплатный аудит</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Открыть меню">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="/services/" data-i18n="nav.services">Услуги</a>
+      <a href="/cases/" data-i18n="nav.cases">Кейсы</a>
+      <a href="#process" data-i18n="nav.process">Как мы работаем</a>
+      <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="#contact" class="btn btn-primary" data-i18n="nav.cta">Получить бесплатный аудит</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Ваш внешний технологический отдел</p>
+          <h1 class="reveal delay-1" data-i18n="hero.h1" data-i18n-html>
+            Вашему бизнесу не нужен ещё один&nbsp;сайт.
+            <em>Ему нужен собственный технологический отдел.</em>
+          </h1>
+          <p class="lede reveal delay-2" data-i18n="hero.lede">
+            Мы анализируем ваш бизнес, находим, где вы теряете клиентов, время и выручку,
+            и создаём цифровые системы, которые устраняют эти узкие места и помогают компании расти.
+          </p>
+          <div class="hero-cta reveal delay-3">
+            <a href="#contact" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Получить бесплатный аудит бизнеса</a>
+            <a href="#contact" class="btn btn-ghost btn-lg" data-i18n="hero.ctaSecondary">Записаться на стратегический звонок</a>
+          </div>
+          <p class="trust-note reveal delay-4">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.5V8l2.3 1.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <span data-i18n="hero.trust">Персональный аудит с практическими рекомендациями — в течение 24 часов.</span>
+          </p>
+        </div>
+
+        <!-- Audit report visual -->
+        <div class="hero-visual reveal delay-2" aria-hidden="true">
+          <div class="audit-card">
+            <div class="audit-header">
+              <div>
+                <p class="audit-title" data-i18n="audit.title">Аудит бизнеса</p>
+                <p class="audit-sub" data-i18n="audit.sub">Где утекает выручка</p>
+              </div>
+              <span class="audit-badge" data-i18n="audit.badge">Готов за 24 ч</span>
+            </div>
+            <ul class="audit-rows">
+              <li class="audit-row">
+                <span class="row-dot dot-red"></span>
+                <div class="row-text">
+                  <p data-i18n="audit.r1t">Ответ на заявку — через 6 часов</p>
+                  <p class="row-fix" data-i18n="audit.r1f">→ Мгновенный автоматический ответ</p>
+                </div>
+              </li>
+              <li class="audit-row">
+                <span class="row-dot dot-amber"></span>
+                <div class="row-text">
+                  <p data-i18n="audit.r2t">Заказы вносятся в 3 системы вручную</p>
+                  <p class="row-fix" data-i18n="audit.r2f">→ Единый связанный процесс</p>
+                </div>
+              </li>
+              <li class="audit-row">
+                <span class="row-dot dot-amber"></span>
+                <div class="row-text">
+                  <p data-i18n="audit.r3t">Непонятно, что работает, а что нет</p>
+                  <p class="row-fix" data-i18n="audit.r3f">→ Живой дашборд бизнеса</p>
+                </div>
+              </li>
+              <li class="audit-row row-done">
+                <span class="row-dot dot-green"></span>
+                <div class="row-text">
+                  <p data-i18n="audit.r4t">Рекомендации ранжированы по отдаче</p>
+                  <p class="row-fix" data-i18n="audit.r4f">Сначала — самые прибыльные исправления</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="float-chip chip-one">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 8.5L5.5 12L12 3" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="audit.chip1">Напоминания автоматизированы</span>
+          </div>
+          <div class="float-chip chip-two">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 12V5M3.5 12V8M10.5 12V2.5" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/></svg>
+            <span data-i18n="audit.chip2">Часы команды возвращены</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROBLEMS ===================== -->
+    <section class="section" id="problems">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="problems.eyebrow">Звучит знакомо?</p>
+          <h2 data-i18n="problems.h2">Растущий бизнес упирается в одни и те же стены.</h2>
+          <p class="section-sub" data-i18n="problems.sub">Это не технологические проблемы. Это проблемы бизнеса — и с каждым месяцем они обходятся всё дороже.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card problem-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a7 7 0 0 0-7 7c0 2.4 1.2 4 2.5 5.3.9.9 1.5 1.7 1.5 2.7h6c0-1 .6-1.8 1.5-2.7C17.8 14 19 12.4 19 10a7 7 0 0 0-7-7Z" stroke="currentColor" stroke-width="1.6"/><path d="M10 21h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M15 9l-6 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="problems.c1t">Клиенты уходят, не купив</h3>
+            <p data-i18n="problems.c1d">Люди заходят, сомневаются и исчезают. Ничто не возвращает их, и никто не знает, почему они ушли.</p>
+          </article>
+
+          <article class="card problem-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 15.5v4M17 17.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="problems.c2t">Сотрудники каждый день повторяют ручную работу</h3>
+            <p data-i18n="problems.c2d">Копирование данных, согласования, таблицы — оплачиваемые часы сотрудников уходят на работу, которую должна делать система.</p>
+          </article>
+
+          <article class="card problem-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v6M12 14v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M5 20a7 7 0 1 1 14 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="problems.c3t">Заявки теряются</h3>
+            <p data-i18n="problems.c3d">Обращения оседают в почте, звонках и мессенджерах. Пока кто-то отвечает, клиент уже купил у конкурента.</p>
+          </article>
+
+          <article class="card problem-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8 12l2-2 2 1.5L15.5 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 data-i18n="problems.c4t">Сайт не приносит бизнесу денег</h3>
+            <p data-i18n="problems.c4d">Он существует, нормально выглядит и почти ничего не даёт. Визитка там, где должен быть канал продаж.</p>
+          </article>
+
+          <article class="card problem-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M10 6.5h5a2 2 0 0 1 2 2V13M14 17.5H9a2 2 0 0 1-2-2V11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 3"/></svg></div>
+            <h3 data-i18n="problems.c5t">Ваши системы не связаны между собой</h3>
+            <p data-i18n="problems.c5d">Бухгалтерия не знает о продажах. Продажи — о складе. Ваша команда и есть интеграция: всё перепечатывается вручную.</p>
+          </article>
+
+          <article class="card problem-card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 18c2-1 3-6 5-6s2.5 3 4 3 2.5-9 5-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 21h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="problems.c6t">Рост превращается в операционный хаос</h3>
+            <p data-i18n="problems.c6d">Больше клиентов должно означать больше прибыли. Вместо этого — больше ошибок, авралов и бессонных ночей.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OUTCOMES ===================== -->
+    <section class="section section-tinted" id="outcomes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="outcomes.eyebrow">Что вы получаете</p>
+          <h2 data-i18n="outcomes.h2">Наша работа измеряется результатами вашего бизнеса. И ничем другим.</h2>
+          <p class="section-sub" data-i18n="outcomes.sub">Вы покупаете у нас не технологии, а результат, который они приносят.</p>
+        </div>
+
+        <div class="grid grid-3 outcomes-grid">
+          <div class="outcome reveal">
+            <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 data-i18n="outcomes.o1t">Рост выручки</h3>
+            <p data-i18n="outcomes.o1d">Вы перестанете терять заявки и начнёте доводить до покупки больше клиентов, которые уже к вам приходят.</p>
+          </div>
+          <div class="outcome reveal">
+            <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7l5 5 4-3 7 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 12v5h-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 data-i18n="outcomes.o2t">Снижение операционных затрат</h3>
+            <p data-i18n="outcomes.o2d">Меньше двойной работы, ручных ошибок и скрытых расходов на разрозненные инструменты.</p>
+          </div>
+          <div class="outcome reveal">
+            <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <h3 data-i18n="outcomes.o3t">Автоматизация рутины</h3>
+            <p data-i18n="outcomes.o3d">Повторяющиеся задачи выполняются сами — надёжно, мгновенно, круглосуточно и без вашего участия.</p>
+          </div>
+          <div class="outcome reveal">
+            <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l2.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="outcomes.o4t">Экономия времени сотрудников</h3>
+            <p data-i18n="outcomes.o4d">Освободите команду от рутины — пусть время уходит на то, что действительно развивает бизнес.</p>
+          </div>
+          <div class="outcome reveal">
+            <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3 data-i18n="outcomes.o5t">Лучший клиентский опыт</h3>
+            <p data-i18n="outcomes.o5d">Быстрые ответы, удобные покупки, ничего не теряется. Клиенты это замечают — и возвращаются.</p>
+          </div>
+          <div class="outcome reveal">
+            <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 20V10M12 20V4M17 20v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="outcomes.o6t">Уверенное масштабирование</h3>
+            <p data-i18n="outcomes.o6d">Системы, которые выдерживают рост, а не ломаются под ним: больше заказов — не значит больше хаоса.</p>
+          </div>
+        </div>
+
+        <div class="outcome-wide card reveal">
+          <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></div>
+          <div>
+            <h3 data-i18n="outcomes.o7t">Обоснованные бизнес-решения</h3>
+            <p data-i18n="outcomes.o7d">Продажи, операции и клиенты — в одной ясной картине. Решайте на основе цифр, а не интуиции.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY US ===================== -->
+    <section class="section" id="why">
+      <div class="container why-inner">
+        <div class="why-copy reveal">
+          <p class="eyebrow" data-i18n="why.eyebrow">Почему выбирают нас</p>
+          <h2 data-i18n="why.h2">Один партнёр, отвечающий за всё, что технологии делают для вашего бизнеса.</h2>
+          <p class="section-sub" data-i18n="why.sub">
+            Обычно у компании несколько подрядчиков: фрилансер делает сайт, агентство — рекламу, ИТ-специалист — интеграции,
+            консультант — стратегию. Каждый отвечает за свой участок, и никто — за общий результат. Мы заменяем их всех одним ответственным партнёром.
+          </p>
+          <a href="#contact" class="btn btn-primary" data-i18n="why.cta">Получить бесплатный аудит</a>
+        </div>
+
+        <ul class="why-list">
+          <li class="reveal">
+            <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <h3 data-i18n="why.i1t">Один партнёр вместо множества подрядчиков</h3>
+              <p data-i18n="why.i1d">Стратегия, дизайн, разработка и автоматизация в одних руках — и одна точка ответственности.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <h3 data-i18n="why.i2t">Сначала бизнес, потом технологии</h3>
+              <p data-i18n="why.i2d">Каждый проект начинается с вашей экономики, а не со списка функций. Если это не двигает показатели бизнеса — мы это не строим.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <h3 data-i18n="why.i3t">Технологии — простым языком</h3>
+              <p data-i18n="why.i3d">Вы всегда будете понимать, что мы делаем, зачем и что это значит для прибыли. Никакого жаргона.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <h3 data-i18n="why.i4t">Долгосрочное партнёрство</h3>
+              <p data-i18n="why.i4d">Мы остаёмся после запуска: улучшаем, поддерживаем и адаптируем системы вместе с ростом бизнеса.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <h3 data-i18n="why.i5t">Прозрачная коммуникация</h3>
+              <p data-i18n="why.i5d">Понятные приоритеты, честные сроки и регулярные отчёты. Вы всегда знаете, на каком этапе работа и что будет дальше.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <h3 data-i18n="why.i6t">Решения под ваш бизнес</h3>
+              <p data-i18n="why.i6d">Никаких шаблонов и универсальных пакетов. Решения строятся вокруг того, как реально работает ваша компания.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESS ===================== -->
+    <section class="section section-tinted" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="process.eyebrow">Как мы работаем</p>
+          <h2 data-i18n="process.h2">Понятный путь от «что-то не так» до «всё работает».</h2>
+          <p class="section-sub" data-i18n="process.sub">Вы будете точно знать, что происходит на каждом этапе — ещё до первых вложений.</p>
+        </div>
+
+        <ol class="process">
+          <li class="process-step reveal">
+            <span class="step-num">01</span>
+            <h3 data-i18n="process.s1t">Аудит бизнеса</h3>
+            <p data-i18n="process.s1d">Изучаем, как реально работает ваш бизнес, и находим, где теряются клиенты, время и деньги. Бесплатно, и результат остаётся у вас.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">02</span>
+            <h3 data-i18n="process.s2t">Стратегия</h3>
+            <p data-i18n="process.s2d">Вместе решаем, что даст наибольшую отдачу, согласуем объём и стоимость, фиксируем критерии успеха.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">03</span>
+            <h3 data-i18n="process.s3t">Внедрение</h3>
+            <p data-i18n="process.s3d">Строим и запускаем поэтапно: рабочий результат вы видите через недели, а не «большую премьеру» через год.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">04</span>
+            <h3 data-i18n="process.s4t">Оптимизация</h3>
+            <p data-i18n="process.s4d">Сверяем запущенное с реальными показателями бизнеса и дорабатываем, пока оно не начнёт работать в полную силу.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">05</span>
+            <h3 data-i18n="process.s5t">Долгосрочное партнёрство</h3>
+            <p data-i18n="process.s5d">Работаем как ваш технологический отдел: замечаем следующую возможность раньше, чем она станет следующей проблемой.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== TECHNOLOGIES ===================== -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="tech.eyebrow">Наши инструменты</p>
+          <h2 data-i18n="tech.h2">Мы используем технологии не ради технологий, а ради результата для бизнеса.</h2>
+          <p class="section-sub" data-i18n="tech.sub">Вам не придётся выбирать технологии — это наша работа. Вот что каждая из них даёт бизнесу.</p>
+        </div>
+
+        <div class="grid grid-3 tech-grid">
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t1t">Заказная разработка</h3>
+            <p data-i18n="tech.t1d">Если готовые сервисы заставляют бизнес подстраиваться под них — мы создаём систему, устроенную так, как работает ваша компания.</p>
+            <a class="link-more" href="/services/custom-software/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t2t">Искусственный интеллект</h3>
+            <p data-i18n="tech.t2d">Мгновенные ответы клиентам, подготовка документов, сортировка обращений и аналитика — там, где это окупается.</p>
+            <a class="link-more" href="/services/ai/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t3t">Автоматизация</h3>
+            <p data-i18n="tech.t3d">Повторяющиеся многошаговые задачи превращаются в процессы, которые выполняются сами — без ошибок, задержек и переработок.</p>
+            <a class="link-more" href="/services/automation/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t4t">CRM</h3>
+            <p data-i18n="tech.t4d">Каждый лид и клиент — в одном месте: напоминания срабатывают вовремя, и ничего не ускользает.</p>
+            <a class="link-more" href="/services/crm/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t5t">Сайты для бизнеса</h3>
+            <p data-i18n="tech.t5d">Не визитка, а канал продаж: сайт, который превращает посетителей в заявки, записи и заказы.</p>
+            <a class="link-more" href="/services/websites/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t6t">Внутренние платформы</h3>
+            <p data-i18n="tech.t6d">Одно место, где команда управляет заказами, проектами и операциями, — вместо пяти таблиц и чата.</p>
+            <a class="link-more" href="/services/custom-software/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t7t">Дашборды</h3>
+            <p data-i18n="tech.t7d">Ключевые показатели — продажи, затраты, воронка — в одном живом окне, чтобы решения не зависели от интуиции.</p>
+            <a class="link-more" href="/services/analytics/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t8t">Интеграции</h3>
+            <p data-i18n="tech.t8d">Связываем инструменты, которыми вы уже пользуетесь: данные передаются сами, команда перестаёт их перепечатывать.</p>
+            <a class="link-more" href="/services/integrations/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+          <article class="card tech-card reveal">
+            <h3 data-i18n="tech.t9t">Аналитика</h3>
+            <p data-i18n="tech.t9d">Понимайте, какой маркетинг окупается, где отваливаются клиенты и что чинить в первую очередь.</p>
+            <a class="link-more" href="/services/analytics/" data-i18n="tech.more">Подробнее →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CASE STUDIES ===================== -->
+    <section class="section section-tinted" id="cases">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="cases.eyebrow">Кейсы</p>
+          <h2 data-i18n="cases.h2">На входе — проблема бизнеса. На выходе — результат для бизнеса.</h2>
+        </div>
+
+        <div class="grid grid-3 cases-grid">
+          <article class="card case-card reveal">
+            <p class="case-tag" data-i18n="cases.c1tag">Оптовая дистрибуция</p>
+            <div class="case-block">
+              <h4 data-i18n="cases.problem">Проблема</h4>
+              <p data-i18n="cases.c1p">Заказы приходили по телефону и почте, затем вручную вносились в три разные системы. Ошибки были частыми, а сотрудники целыми днями занимались вводом данных.</p>
+            </div>
+            <div class="case-block">
+              <h4 data-i18n="cases.solution">Решение</h4>
+              <p data-i18n="cases.c1s">Единая платформа заказов, связанная со складом и выставлением счетов, с автоматическими подтверждениями клиентам.</p>
+            </div>
+            <div class="case-block case-result">
+              <h4 data-i18n="cases.result">Результат</h4>
+              <p data-i18n="cases.c1r">Ошибки в заказах практически исчезли, та же команда обрабатывает заметно больше объёма, а владелец видит каждый заказ в реальном времени.</p>
+            </div>
+            <a class="link-more" href="/cases/wholesale-orders/" data-i18n="cases.read">Читать кейс →</a>
+          </article>
+
+          <article class="card case-card reveal">
+            <p class="case-tag" data-i18n="cases.c2tag">Медицинская клиника</p>
+            <div class="case-block">
+              <h4 data-i18n="cases.problem">Проблема</h4>
+              <p data-i18n="cases.c2p">Пропущенный звонок означал потерянную запись. Регистратура была перегружена, а пациенты регулярно забывали о приёмах.</p>
+            </div>
+            <div class="case-block">
+              <h4 data-i18n="cases.solution">Решение</h4>
+              <p data-i18n="cases.c2s">Онлайн-запись с автоматическими напоминаниями и мгновенными ответами на типовые вопросы пациентов.</p>
+            </div>
+            <div class="case-block case-result">
+              <h4 data-i18n="cases.result">Результат</h4>
+              <p data-i18n="cases.c2r">Записи теперь приходят круглосуточно, неявки заметно снизились, а у регистратуры наконец есть время на пациентов в холле.</p>
+            </div>
+            <a class="link-more" href="/cases/clinic-booking/" data-i18n="cases.read">Читать кейс →</a>
+          </article>
+
+          <article class="card case-card reveal">
+            <p class="case-tag" data-i18n="cases.c3tag">Профессиональные услуги</p>
+            <div class="case-block">
+              <h4 data-i18n="cases.problem">Проблема</h4>
+              <p data-i18n="cases.c3p">Лиды с сайта, рекламы и рекомендаций попадали в разные почтовые ящики. Работа с ними держалась на памяти, и сделки тихо умирали.</p>
+            </div>
+            <div class="case-block">
+              <h4 data-i18n="cases.solution">Решение</h4>
+              <p data-i18n="cases.c3s">Каждый лид попадает в единую CRM с автоматическим распределением, напоминаниями и наглядной воронкой.</p>
+            </div>
+            <div class="case-block case-result">
+              <h4 data-i18n="cases.result">Результат</h4>
+              <p data-i18n="cases.c3r">Каждое обращение получает ответ в тот же день, ничего не теряется, а партнёры наконец видят реальную воронку продаж.</p>
+            </div>
+            <a class="link-more" href="/cases/leads-crm/" data-i18n="cases.read">Читать кейс →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="container faq-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="faq.eyebrow">Вопросы и ответы</p>
+          <h2 data-i18n="faq.h2">Честные вопросы. Прямые ответы.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q1">Почему не нанять собственных сотрудников?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.a1">Сильная команда в штате — это несколько зарплат на полную ставку, месяцы найма и руководитель, который сможет ими управлять. Большинству малых и средних компаний столько ресурсов каждый день не нужно — нужна серьёзная экспертиза для конкретных задач. Мы даём возможности целого отдела за долю затрат на его содержание — с первого дня.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q2">Почему не фрилансеры?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.a2">Фрилансер выполняет задачу, но не отвечает за результат. Вам всё равно придётся самим решать, что строить, координировать исполнителей и поддерживать сделанное после того, как они уйдут. Мы берём на себя ответственность за результат — и остаёмся с вами и через год: поддерживаем и развиваем то, что построили.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q3">Сколько занимает внедрение?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.a3">Зависит от объёма, но мы сознательно работаем этапами: первые рабочие улучшения обычно запускаются за недели, а не месяцы. Вы рано видите пользу, и каждый следующий этап опирается на уже работающий результат. В аудите будет реалистичный график — ещё до каких-либо обязательств с вашей стороны.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q4">Как строится работа день за днём?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.a4">У вас один контакт, который говорит на языке бизнеса, а не кода. Мы вместе согласуем приоритеты, регулярно присылаем понятные отчёты о прогрессе и сверяем работу с бизнес-показателями, которые договорились двигать. Вы никогда не гадаете, что происходит и за что платите.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q5">Сколько это стоит?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq.a5">Дешевле найма, дороже шаблона — и всегда с привязкой к результату. После бесплатного аудита вы получите понятное предложение с фиксированным объёмом и стоимостью каждого этапа — начиная с шагов, которые дадут наибольший эффект. Если по цифрам для вашего бизнеса это не сходится, мы прямо об этом скажем. Аудит бесплатен в любом случае.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FINAL CTA ===================== -->
+    <section class="section cta-section" id="contact">
+      <div class="container cta-inner">
+        <div class="cta-copy reveal">
+          <h2 data-i18n="cta.h2">Давайте найдём, где ваш бизнес теряет деньги.</h2>
+          <p class="section-sub" data-i18n="cta.sub">
+            Запросите бесплатный аудит бизнеса. Мы определим ваши главные возможности,
+            прежде чем вы потратите хоть копейку.
+          </p>
+          <ul class="cta-points">
+            <li>
+              <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span data-i18n="cta.p1">Персональный аудит в течение 24 часов</span>
+            </li>
+            <li>
+              <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span data-i18n="cta.p2">Практические рекомендации — пригодятся вам с нами или без нас</span>
+            </li>
+            <li>
+              <span class="why-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span data-i18n="cta.p3">Без давления и обязательств</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="card lead-form reveal" id="leadForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name" data-i18n="form.name">Имя</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Анна Смирнова" data-i18n-placeholder="form.namePh" required />
+            </div>
+            <div class="form-field">
+              <label for="company" data-i18n="form.company">Компания</label>
+              <input type="text" id="company" name="company" autocomplete="organization" placeholder="Ваша компания" data-i18n-placeholder="form.companyPh" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="anna@company.ru" data-i18n-placeholder="form.emailPh" required />
+          </div>
+          <div class="form-field">
+            <label for="phone"><span data-i18n="form.phone">Телефон / Telegram</span> <span class="optional" data-i18n="form.optional">(необязательно)</span></label>
+            <input type="text" id="phone" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00 или @nickname" data-i18n-placeholder="form.phonePh" />
+          </div>
+          <div class="form-field">
+            <label for="website"><span data-i18n="form.website">Сайт</span> <span class="optional" data-i18n="form.optional">(необязательно)</span></label>
+            <input type="text" id="website" name="website" autocomplete="url" inputmode="url" placeholder="vashacompaniya.ru" data-i18n-placeholder="form.websitePh" />
+          </div>
+          <div class="form-field">
+            <label for="challenge" data-i18n="form.challenge">Главная проблема бизнеса</label>
+            <textarea id="challenge" name="challenge" rows="4" placeholder="Например: заявки есть, но большинство не превращается в продажи…" data-i18n-placeholder="form.challengePh" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn" data-i18n="form.submit">Запросить бесплатный аудит</button>
+          <p class="form-error" id="formError" hidden data-i18n="form.error">Не удалось отправить заявку. Попробуйте ещё раз или напишите нам на почту.</p>
+          <p class="form-note" data-i18n="form.note">Отвечаем лично в течение 24 часов. Никаких рассылок и спама.</p>
+
+          <div class="form-success" hidden>
+            <span class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5L10 17.5L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="form.successTitle">Заявка получена.</h3>
+            <p data-i18n="form.successBody">Спасибо — мы уже изучаем ваш бизнес. Ждите персональный аудит в течение 24 часов.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Meridian">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="7" fill="#2563EB"/>
+            <path d="M9 18.5V9.5L14 14.5L19 9.5V18.5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-name">Meridian</span>
+        </a>
+        <p data-i18n="footer.tagline">Внешний технологический отдел для растущего бизнеса.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/services/websites/" data-i18n="tech.t5t">Сайты для бизнеса</a>
+        <a href="/services/crm/" data-i18n="tech.t4t">CRM</a>
+        <a href="/services/automation/" data-i18n="tech.t3t">Автоматизация</a>
+        <a href="/services/ai/" data-i18n="tech.t2t">Искусственный интеллект</a>
+        <a href="/services/custom-software/" data-i18n="tech.t1t">Заказная разработка</a>
+        <a href="/services/integrations/" data-i18n="tech.t8t">Интеграции</a>
+        <a href="/services/analytics/" data-i18n="tech.t9t">Аналитика</a>
+        <a href="/cases/" data-i18n="nav.cases">Кейсы</a>
+        <a href="#contact" data-i18n="footer.audit">Бесплатный аудит</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Meridian. <span data-i18n="footer.rights">Все права защищены.</span></p>
+      <a href="mailto:hello@meridian.example">hello@meridian.example</a>
+    </div>
+  </footer>
+
+  <script src="i18n.js?v=4"></script>
+  <script src="script.js?v=3"></script>
+</body>
+</html>
